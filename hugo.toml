@@ -39,6 +39,10 @@ disableRSS     = false
 disableSitemap = false
 disable404     = false
 
+[services]
+  [services.googleAnalytics]
+    ID = 'G-KBCW53YDNQ'
+
 [languages]
 [languages.en]
 title = "Ben Hays"
