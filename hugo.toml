@@ -89,3 +89,12 @@ url = "https://github.com/benjaminhays"
 [[params.social]]
 name = "linkedin"
 url = "https://www.linkedin.com/in/benjaminhays42"
+
+[params.giscus]
+enable = true
+repo = "benjaminhays/giscus"
+repoid = "R_kgDOM8EW7A"
+category = "General"
+categoryid = "DIC_kwDOM8EW7M4CjGh9"
+mapping = "pathname"
+theme = "preferred_color_scheme"
