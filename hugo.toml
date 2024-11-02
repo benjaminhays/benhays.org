@@ -11,7 +11,6 @@ tag = 'tags'
 
 [params]
 footerContent = '<a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener">CC BY-NC 4.0</a>'
-#customCSS = ["/css/style.css"]
 
 paginationSize = 20
 homeCollectionTitle = 'Posts'

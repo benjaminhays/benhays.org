@@ -140,7 +140,7 @@ Once you've found a good balance of security and usability that works for you, y
 You can find more complete versions of these playbooks, configurations, and other assorted scripts/utilities at: https://github.com/benjaminhays/homelab-automation/
 
 **P.S.**
-Sorry for the long delay in articles being posted, curricular responsibilites gave me little time to work on my blog. Should hopefully be more regular in coming weeks/months
+Sorry for the long delay in articles being posted, curricular responsibilities gave me little time to work on my blog. Should hopefully be more regular in coming weeks/months
 
 [^1]: https://thenewstack.io/the-terrapin-attack-a-new-threat-to-ssh-integrity/
 [^2]: https://github.com/jtesta/ssh-audit
