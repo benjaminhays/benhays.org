@@ -65,7 +65,7 @@ url = "/posts"
 # Syntax highlight on code blocks
 [markup]
 [markup.highlight]
-style = 'github'
+style = 'catppuccin-frappe'
 
 [[deployment.matchers]]
 pattern = "^.+\\.(js|css|svg|ttf|woff2)$"
