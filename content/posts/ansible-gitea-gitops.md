@@ -43,13 +43,14 @@ These roles and playbooks are fairly minimal and not too complex but I do enjoy 
 
 ## Gitea Actions to the Rescue!
 
-The answer, if the title did not make it obvious, is GitHub Actions (or rather Gitea Actions, but we'll get to that). Gitea were the missing piece in transforming my Ansible playbooks from a manual toolset to a fully automated configuration management system. 
+The answer, if the title did not make it obvious, is GitHub Actions (or rather Gitea Actions, but we'll get to that). Gitea were the missing piece in transforming my Ansible playbooks from a manual toolset to a fully automated configuration management system.
 
 If you've never encountered it, [Gitea Actions](https://docs.gitea.com/usage/actions/overview) is essentially an open-source, self-hosted alternative to GitHub Actions, designed to provide continuous integration and continuous deployment (CI/CD) capabilities directly within a Git repository. Gitea Actions uses a workflow syntax nearly identical to GitHub's, making it remarkably easy to migrate or adapt existing workflows.
 
 The workflow files are written in YAML, stored in the `.gitea/workflows/` directory of a repository. These files define exactly how automation should occur - specifying triggers, environment requirements, and the precise steps to execute. These workflow files allow Gitea Actions to spin up ephemeral runners - temporary Docker containers that execute the specified workflow steps in order. These runners are self-hosted, allowing me to use my own infrastructure for running jobs. In my homelab, this means I can run complex deployment and testing workflows without relying on external services in the cloud, paying for hosted runners, or most importantly create a security risk by allowing external traffic to manage my servers.
 
 The following is the Gitea Action that generated the site you're currently reading:
+
 ```yml
 # .gitea/workflows/build.yaml
 name: Build Hugo Site
@@ -82,7 +83,7 @@ My workflows, like the one shown above are fairly rudimentary examples, but they
 
 ## Gitea Actions for Ansible
 
-Now that we've covered that primer, let's take a closer look at the two workflows that power my infrastructure automation: `ansible-deploy.yml` and `ansible-lint.yml`. 
+Now that we've covered that primer, let's take a closer look at the two workflows that power my infrastructure automation: `ansible-deploy.yml` and `ansible-lint.yml`.
 
 ### Deployment Workflow
 
@@ -146,7 +147,6 @@ The dependency and environment setup follows a careful, reproducible pattern:
 
 Caching Python packages might seem like a minor optimization, but it significantly speeds up repeated workflow runs. The explicit installation of Ansible Galaxy requirements ensures that all necessary roles and collections are available.
 
-
 ```yaml
 - name: Run playbook
   uses: dawidd6/action-ansible-playbook@v2
@@ -160,6 +160,7 @@ Caching Python packages might seem like a minor optimization, but it significant
       --inventory Ansible/inventory/homelab.ini
       --extra-vars "@Ansible/homelab-vault/secrets.yml
 ```
+
 As mentioned before, the beauty of Gitea Actions is that I can easily grab a task made for GitHub and include it in my code. The instruction above is what does most of the heavy lifting, Ansible-wise.
 
 Notice that the prior action specifies an Ansible Vault password and a reference to `secrets.yml`. This is an encrypted archive of CI/CD secrets used in the playbook that I have stored on a private Gitea repository which the action pulled in a previous step. This way I can use privileged information in my Ansible automation whilst keeping it safe and secure.
