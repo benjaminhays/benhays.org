@@ -10,7 +10,7 @@ tags:
 
 ## Introduction
 
-If you've spent a bit of time in the Linux community, especially anything kernel-related, you may be familiar with [Linux News Weekly](https://lwn.net). It's an invaluable resource for kernel development news, security updates, and general open source coverage. While they offer RSS for syndication, I found myself wanting more control over the feeds themselves - specifically, the ability to filter out subscriber-only articles.
+If you've spent a bit of time in the Linux community, especially anything kernel-related, you may be familiar with [Linux Weekly News](https://lwn.net). It's an invaluable resource for kernel development news, security updates, and general open source coverage. While they offer RSS for syndication, I found myself wanting more control over the feeds themselves - specifically, the ability to filter out subscriber-only articles.
 
 **Disclaimer**: I completely support the efforts of LWN.net, and you should strongly consider purchasing a membership there if you are able to. As a student, it's unfortunately a bit outside of the realm of possibility for me right now. All of the original RSS feeds used are publicly available for free on their website.
 
