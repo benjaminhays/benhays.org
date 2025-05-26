@@ -33,7 +33,6 @@ enableMissingTranslationPlaceholders = false
 disableRSS      = false
 disableSitemap  = false
 disable404      = false
-googleAnalytics = 'G-KBCW53YDNQ'
 
 # Appearance settings
 theme = 'auto'
@@ -48,6 +47,10 @@ I'm currently a full-time high school student in the USA, but I make time for st
 The code for [this website](https://git.benhays.org/BenHays42/Personal-Website/) and a few of my other projects is available at [git.benhays.org](https://git.benhays.org)
 
 If you need to reach out or just have a quick convo, you can best reach me by email: ben@benhays.org, but you can also find me on LinkedIn from time-to-time"""
+
+[params.googleAnalytics]
+ID = "G-KBCW53YDNQ"  # Your GA4 Measurement ID
+enabled = true
 
 # Main menu pages
 [[params.menu]]
