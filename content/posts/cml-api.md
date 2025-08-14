@@ -15,9 +15,11 @@ As I've been working through my SAUTO 300-735 exam preparation, I've found mysel
 
 The CML REST API provides functionally identical capabilities as the GUI interface, so it was fairly easy to automate common tasks like listing nodes and working with node configurations.
 
+![Cisco Modeling Labs](/images/cml.png)
+
 ## The Code
 
-The script is fairly straightforward but covers the essential workflow for interacting with CML programmatically. Here's a few code exerpts for reference ([find the full script here](#full-script)):
+The script is fairly straightforward but covers the essential workflow for interacting with CML programmatically. Here's a few code excerpts for reference ([find the full script here](#full-script)):
 
 ```python
 #!/usr/bin/env python3

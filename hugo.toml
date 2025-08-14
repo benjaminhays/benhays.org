@@ -69,6 +69,10 @@ url = "/posts"
 name = "til"
 url = "/til"
 
+[[params.menu]]
+name = "certs"
+url = "/certifications"
+
 # Syntax highlight on code blocks
 [markup]
 [markup.highlight]
