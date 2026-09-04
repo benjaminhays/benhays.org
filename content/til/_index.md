@@ -1,6 +1,6 @@
 ---
 title: "Today I Learned"
-description: "Quick notes and discoveries"
+description: "brief notes"
 ---
 
-A collection of small things I learn daily.
+A collection of things too small to be blog posts
