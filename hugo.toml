@@ -18,14 +18,12 @@ homeCollection = 'posts'
 readTime = true
 showTags = true
 
-# Meta
 description = "Benjamin Hays: Information Security Student"
 keywords = "benjamin, ben hays, hays, Benjamin Hays, security, technology, infosec, IT, blog"
 images = [""]
 
-# Generator Options
 breadcrumbs     = true
-listSummaries   = false 
+listSummaries   = false
 enableRobotsTXT = true
 enableGitInfo   = true
 enableEmoji     = true
@@ -34,7 +32,6 @@ disableRSS      = false
 disableSitemap  = false
 disable404      = false
 
-# Appearance settings
 theme = 'auto'
 colorPalette = 'default'
 hideHeader = false
@@ -42,14 +39,14 @@ hideHeader = false
 # Intro on main page, content is markdown
 homeIntroTitle = ''
 homeIntroContent = """
-I'm currently a full-time high school student in the USA, but I study computer science and networking in my free-time.
+I’m currently a high school student in New Hampshire. I study cybersecurity and information systems in my free time.
 
-The code for [this website](https://git.benhays.org/BenHays42/Personal-Website/) and a few of my other projects is available at [git.benhays.org](https://git.benhays.org/explore/repos)
+You can find the source code for this site and other projects on my [GitHub](https://github.com/benjaminhays). Everything below is freely licensed, do with it as you wish.
 
-If you need to reach out, you can best reach me by email: ben@benhays.org, but you can also find me on LinkedIn from time-to-time"""
+If you need to reach out, you can best reach me by email: ben@benhays.org, but you may also find me on LinkedIn. I do not use X/Twitter, Bluesky, Mastodon, or other such platforms."""
 
 [params.googleAnalytics]
-ID = "G-KBCW53YDNQ" # GA4 Measurement ID
+ID = "G-KBCW53YDNQ"
 enabled = true
 
 # Main menu pages
@@ -73,7 +70,6 @@ url = "/til"
 name = "certs"
 url = "/certifications"
 
-# Syntax highlight on code blocks
 [markup]
 [markup.highlight]
 style = 'catppuccin-frappe'
