@@ -15,7 +15,7 @@ I'm Benjamin Hays, a high school senior in Keene, New Hampshire. I spend most of
 - I work part-time as an entertainment TA at Walmart, covering electronics, entertainment, and photo/video sales and support. This mostly goes to support my used book addiction on eBay.
 - I've been a PHP modernization consultant for Senior Learners down in Ocala, FL since October of 2026. I'm rewriting a legacy, declarative PHP 7 course-management system in modern PHP 8, keeping it working for administrators while fixing security issues and paying down about twelve years of technical debt.
 - I'm also a tech helper at Congregation Ahavas Achim (Jun 2025–present), where I handle A/V for a small, local synagogue. I work with a Yamaha DM3 mixer, hearing-assistance systems, Zoom, and whatever else the service needs.
-- I interned for Mayor Jahn Kahn on his reelection campaign (Aug–Nov 2025), where I canvassed, delivered signs, mined voter data with VoteBuilder, and updated the campaign website for the 2025 election. We got over 90% of the vote :)
+- I interned for Mayor Jay Kahn on his reelection campaign (Aug–Nov 2025), where I canvassed, delivered signs, mined voter data with VoteBuilder, and updated the campaign website for the 2025 election. We got over 90% of the vote :)
 - I've also been the administrator for the website for Five Element Acupuncture also in Keene. I moved an aging WordPress site off an unsupported version and built automated backups to remote storage, following best practices.
 
 ## Education
