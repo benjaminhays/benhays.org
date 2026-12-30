@@ -1,6 +1,7 @@
 ---
 title: "What We Can Learn From the Polyfill Supply Chain Attack"
 date: 2024-07-01
+draft: true
 description: The Polyfill supply chain attack highlights critical security vulnerabilities in the web ecosystem. What can be done to secure open-source dependencies and mitigate supply chain risks?
 tags:
   - Security
