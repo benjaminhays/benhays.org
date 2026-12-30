@@ -50,20 +50,38 @@
 </div>
 
 <style>
+    .home-columns {
+        display: flex;
+        gap: 1.75rem;
+        align-items: flex-start;
+    }
+
+    .home-posts {
+        flex: 1 1 auto;
+        min-width: 0;
+    }
+
+    @media screen and (max-width: 680px) {
+        .home-columns {
+            flex-direction: column;
+            gap: 0;
+        }
+    }
+
     .gr-shelf {
         padding-bottom: 1rem;
+        flex: 0 0 230px;
     }
 
     .gr-columns {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 1.5rem;
-        align-items: start;
+        display: flex;
+        flex-direction: column;
     }
 
-    @media screen and (max-width: 640px) {
-        .gr-columns {
-            grid-template-columns: 1fr;
+    @media screen and (max-width: 680px) {
+        .gr-shelf {
+            flex: 1 1 auto;
+            width: 100%;
         }
     }
 
