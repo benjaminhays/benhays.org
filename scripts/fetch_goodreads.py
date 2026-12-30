@@ -17,7 +17,7 @@ from pathlib import Path
 USER_ID = "190807552"
 PROFILE = "https://www.goodreads.com/user/show/190807552-benjamin-hays"
 API = "https://api.piratereads.com"
-RECENT_LIMIT = 6
+RECENT_LIMIT = 4
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "goodreads.json"
 

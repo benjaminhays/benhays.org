@@ -2,6 +2,7 @@
 <div class="list-container gr-shelf">
     <h1>Bookshelf</h1>
 
+    <div class="gr-columns">
     {{ with .currently_reading }}
     <div class="gr-block">
         <p class="gr-label">currently reading</p>
@@ -41,6 +42,7 @@
         {{ end }}
     </div>
     {{ end }}
+    </div>
 
     <p class="gr-more">
         <a href="{{ .profile }}" target="_blank" rel="noopener noreferrer">more on Goodreads &rarr;</a>
@@ -50,6 +52,19 @@
 <style>
     .gr-shelf {
         padding-bottom: 1rem;
+    }
+
+    .gr-columns {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1.5rem;
+        align-items: start;
+    }
+
+    @media screen and (max-width: 640px) {
+        .gr-columns {
+            grid-template-columns: 1fr;
+        }
     }
 
     .gr-block {
