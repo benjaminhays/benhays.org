@@ -16,7 +16,6 @@ I'm Benjamin Hays, a high school senior in Keene, New Hampshire. I spend most of
 - I'm a PHP modernization consultant for Senior Learners, Inc. (Oct 2026–present). I'm rewriting a legacy, declarative PHP 7 course-management system in modern PHP 8, keeping it working for non-technical administrators while fixing security issues and paying down about twelve years of technical debt.
 - I'm the technical associate at Congregation Ahavas Achim (Jun 2025–present), where I handle A/V for a small synagogue: a Yamaha DM3 mixer, hearing-assistance technology, Zoom, and whatever else a service needs.
 - I interned for Kahn for Mayor (Aug–Nov 2025), a nonpartisan mayoral campaign, where I canvassed, delivered signs, mined voter data with VoteBuilder, and updated the campaign website for the 2025 election.
-- I interned in IT at GreenTree Capital Group (Sep–Nov 2024), building internal web apps in React and Node with the other interns, shipping mock UIs for feature rollouts, and automating common Office 365 workflows with Power Automate.
 - I administer the website for Five Element Acupuncture LLC (Sep 2023–present). I moved an aging WordPress site off an unsupported version and built automated site and user backups to remote storage, following 3-2-1 practice.
 
 ## Education
