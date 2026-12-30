@@ -1,0 +1,131 @@
+{{ with site.Data.goodreads }}
+<div class="list-container gr-shelf">
+    <h1>Bookshelf</h1>
+
+    {{ with .currently_reading }}
+    <div class="gr-block">
+        <p class="gr-label">currently reading</p>
+        {{ range . }}
+        <div class="gr-book">
+            <a class="gr-cover" href="{{ .link }}" target="_blank" rel="noopener noreferrer">
+                <img src="{{ .cover }}" alt="{{ .title }}" loading="lazy" width="45" height="68">
+            </a>
+            <div class="gr-meta">
+                <a class="gr-title" href="{{ .link }}" target="_blank" rel="noopener noreferrer">{{ .title }}</a>
+                <p class="gr-author">{{ .author }}</p>
+            </div>
+        </div>
+        {{ end }}
+    </div>
+    {{ end }}
+
+    {{ with .recently_read }}
+    <div class="gr-block">
+        <p class="gr-label">recently read</p>
+        {{ range . }}
+        <div class="gr-book">
+            <a class="gr-cover" href="{{ .link }}" target="_blank" rel="noopener noreferrer">
+                <img src="{{ .cover }}" alt="{{ .title }}" loading="lazy" width="45" height="68">
+            </a>
+            <div class="gr-meta">
+                <a class="gr-title" href="{{ .link }}" target="_blank" rel="noopener noreferrer">{{ .title }}</a>
+                <p class="gr-author">{{ .author }}</p>
+                {{ if or .rating .finished }}
+                <p class="gr-facts">
+                    {{ with .rating }}<span class="gr-stars" title="{{ . }} out of 5">{{ $r := . }}{{ range seq 5 }}{{ if le . $r }}★{{ else }}☆{{ end }}{{ end }}</span>{{ end }}
+                    {{ with .finished }}<span class="gr-date">{{ time.Format "Jan 2006" . }}</span>{{ end }}
+                </p>
+                {{ end }}
+            </div>
+        </div>
+        {{ end }}
+    </div>
+    {{ end }}
+
+    <p class="gr-more">
+        <a href="{{ .profile }}" target="_blank" rel="noopener noreferrer">more on Goodreads &rarr;</a>
+    </p>
+</div>
+
+<style>
+    .gr-shelf {
+        padding-bottom: 1rem;
+    }
+
+    .gr-block {
+        margin-bottom: 1.25rem;
+    }
+
+    .gr-label {
+        font-family: "Monaspace", monospace;
+        font-size: .75rem;
+        letter-spacing: .04em;
+        color: var(--content-secondary);
+        margin: 0 0 .4rem 0;
+    }
+
+    .gr-book {
+        display: flex;
+        align-items: center;
+        gap: .85rem;
+        padding: .3rem 0;
+    }
+
+    .gr-cover {
+        flex: 0 0 auto;
+        line-height: 0;
+    }
+
+    .gr-cover img {
+        width: 45px;
+        height: 68px;
+        object-fit: cover;
+        border-radius: 3px;
+        border: 1px solid var(--code-border);
+    }
+
+    .gr-meta {
+        display: flex;
+        flex-direction: column;
+        min-width: 0;
+    }
+
+    .gr-title {
+        text-decoration: none;
+        line-height: 1.25;
+    }
+
+    .gr-title:hover {
+        text-decoration: underline;
+    }
+
+    .gr-author {
+        margin: 0;
+        font-size: .8rem;
+        color: var(--content-secondary);
+        line-height: 1.3;
+    }
+
+    .gr-facts {
+        margin: .1rem 0 0 0;
+        font-size: .8rem;
+        line-height: 1.3;
+    }
+
+    .gr-stars {
+        letter-spacing: .08em;
+    }
+
+    .gr-date {
+        margin-left: .5rem;
+        font-family: "Monaspace", monospace;
+        font-size: .72rem;
+        color: var(--content-secondary);
+    }
+
+    .gr-more {
+        margin: .25rem 0 0 0;
+        font-size: .85rem;
+    }
+</style>
+{{ end }}

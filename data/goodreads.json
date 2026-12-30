@@ -1,0 +1,68 @@
+{
+  "profile": "https://www.goodreads.com/user/show/190807552-benjamin-hays",
+  "updated": "2026-12-30",
+  "currently_reading": [
+    {
+      "title": "How to Rule the World",
+      "author": "Theo Baker",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1765262640l/244970115._SX98_.jpg",
+      "link": "https://www.goodreads.com/book/show/244970115-how-to-rule-the-world"
+    },
+    {
+      "title": "An Infinite Descent into Pure Mathematics",
+      "author": "Clive Newstead",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1611453353l/56797794._SX98_.jpg",
+      "link": "https://www.goodreads.com/book/show/56797794-an-infinite-descent-into-pure-mathematics"
+    }
+  ],
+  "recently_read": [
+    {
+      "title": "A History of the Arab Peoples",
+      "author": "Albert Hourani",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1344264637l/854790._SX98_.jpg",
+      "link": "https://www.goodreads.com/book/show/854790.A_History_of_the_Arab_Peoples",
+      "rating": 4,
+      "finished": "2026-12-27"
+    },
+    {
+      "title": "The Boy Who Could Change the World: The Writings of Aaron Swartz",
+      "author": "Aaron Swartz",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1447716923l/23258925._SX98_.jpg",
+      "link": "https://www.goodreads.com/book/show/23258925-the-boy-who-could-change-the-world",
+      "rating": 4,
+      "finished": "2026-12-05"
+    },
+    {
+      "title": "The Beak of the Finch: A Story of Evolution in Our Time",
+      "author": "Jonathan Weiner",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1328236736l/125286._SX98_.jpg",
+      "link": "https://www.goodreads.com/book/show/125286.The_Beak_of_the_Finch",
+      "rating": 2,
+      "finished": "2026-11-30"
+    },
+    {
+      "title": "On Killing Remotely: The Psychology of Killing with Drones",
+      "author": "Wayne Phelps",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1617706473l/55277092._SX98_.jpg",
+      "link": "https://www.goodreads.com/book/show/55277092-on-killing-remotely",
+      "rating": 3,
+      "finished": "2026-11-16"
+    },
+    {
+      "title": "The Shortest History of India: From the World’s Oldest Civilization to Its Largest Democracy",
+      "author": "John Zubrzycki",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1679467241l/123204546._SX98_.jpg",
+      "link": "https://www.goodreads.com/book/show/123204546-the-shortest-history-of-india",
+      "rating": 3,
+      "finished": "2026-11-15"
+    },
+    {
+      "title": "Letters to My Palestinian Neighbor",
+      "author": "Yossi Klein Halevi",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1516481512l/36137570._SX98_.jpg",
+      "link": "https://www.goodreads.com/book/show/36137570-letters-to-my-palestinian-neighbor",
+      "rating": 4,
+      "finished": "2026-11-12"
+    }
+  ]
+}
