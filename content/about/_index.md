@@ -46,3 +46,7 @@ On the offensive side I work through Hack The Box machines and Pro Labs, and pla
 - Recreational math is a lasting interest (math team was a good excuse), along with a number of other academic fields, especially Middle Eastern history and linguistics.
 - I read a lot; [Goodreads](https://www.goodreads.com/user/show/190807552-benjamin-hays) keeps track.
 - I write on this site when I can remember my SSH password; see the [posts](/posts) and [TILs](/til).
+
+## Keys
+
+My PGP key is at [benhays.org/key.asc](/key.asc) (`B41C A042 2913 3E2D 0630  3CEC 332B 2721 7573 D41D`). A signed summary of my cryptographic information is at [crypto.txt](/crypto.txt).

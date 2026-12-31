@@ -1,0 +1,80 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA384
+
+This is a signed summary of relevant cryptographic information for bhays.
+The latest version of this file is always located at:
+  https://benhays.org/crypto.txt
+
+This information is current as of Wednesday Dec 30, 2026.
+
+Contact
+=======
+
+email:  ben@benhays.org
+web:    https://benhays.org/
+irc:    bhays @ irc.libera.chat
+                irc.oftc.net
+xmpp:   TBD
+
+
+OpenPGP key
+===========
+
+pub   nistp384 2026-12-30 [SC] [expires: 2027-12-30]
+      B41CA04229133E2D06303CEC332B27217573D41D
+uid           [ultimate] Benjamin Hays <ben@benhays.org>
+sub   nistp384 2026-12-30 [E] [expires: 2027-12-30]
+sub   nistp384 2026-12-30 [S] [expires: 2027-12-30]
+sub   nistp384 2026-12-30 [A] [expires: 2027-12-30]
+
+
+The latest up to date key including signatures can be found at:
+   https://benhays.org/key.asc
+
+
+Previous keys
+=============
+
+pub   ed25519 2024-08-11 [SC] [expires: 2030-08-10]
+      FA1E8761CF3324688729EC56CE14B8B296ABEFB1
+uid           [ultimate] Benjamin Hays <ben@benhays.org>
+sub   cv25519 2024-08-11 [E] [expires: 2030-08-10]
+Retired 2026-12-30; no longer used.
+
+
+                           _
+                       ,--(_)            .        .     *
+         *       .    /.    \
+                      \:.   /                 _.-----._
+                       `---'          \)|)_ ,'         `. _))|)
+              |                        );-'/             \`-:(
+            -(o)-            .        //  :               :  \\   .
+          .   |                      //_,'; ,.         ,. |___\\
+                 .    __,...,--.     `---':(  `-.___.-'  );----'
+                    ,' :    |   \          \`. `'-'-'' ,'/
+                   :   |    ;   ::          `.`-.,-.-.','
+                ,-.|   :  _//`. ;|            ``---\` :
+               (   \ .- \  `._// |    *             `.'       *
+               |\   :   : _ |.-  :              .        .
+           .   :\: -:  _|\_||  .-(    _..----..
+               :_:  _\\_`.--'  _  \,-'      __ \
+               .` \\_,)--'/ .'    (      ..'--`'          ,-.
+               |.- `-'.-               ,'                (///)
+               :  ,'     .            ;             *     `-'
+         *     :         :           /
+                \      ,'         _,'          .
+                 `._       `-  ,-'                       .
+                  : `--..     :        *                         *
+              .   |           |
+                  |           |
+
+                    So long, and thanks for all the fish.
+
+-----BEGIN PGP SIGNATURE-----
+
+iJUEARMJAB0WIQSRmAw777mdHUl1zeWdLtlHS05TuwUCazWbSwAKCRCdLtlHS05T
+u+56AYCBBYIop5RdPWA77f3xQ5GL03JGGR4UPveCtow++01Qts6jYg+/mVpbN0F5
+Wl44Sc4BgMFmvjYASM/0O8/8gvFwm6NRHb+L5GOPIgay7gtpf1JMBjp3GUX6AqTt
+C9T3+9sYPw==
+=pUcl
+-----END PGP SIGNATURE-----
