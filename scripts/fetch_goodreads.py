@@ -46,6 +46,13 @@ def book(b: dict) -> dict:
     return out
 
 
+def previous() -> dict | None:
+    try:
+        return json.loads(OUT.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return None
+
+
 def main() -> int:
     reading = get(f"{API}/{USER_ID}/currently-reading").get("books") or []
     read = get(f"{API}/{USER_ID}/read?per_page=30").get("books") or []
@@ -58,6 +65,13 @@ def main() -> int:
         "currently_reading": [book(b) for b in reading],
         "recently_read": [book(b) for b in read[:RECENT_LIMIT]],
     }
+
+    # Keep the previous "updated" date when nothing else changed, so a scheduled run with no
+    # new books leaves the file untouched and the workflow makes no commit.
+    old = previous()
+    strip = lambda d: {k: v for k, v in d.items() if k != "updated"}
+    if old is not None and strip(old) == strip(data) and old.get("updated"):
+        data["updated"] = old["updated"]
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")

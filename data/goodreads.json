@@ -1,13 +1,7 @@
 {
   "profile": "https://www.goodreads.com/user/show/190807552-benjamin-hays",
-  "updated": "2026-12-30",
+  "updated": "2027-01-02",
   "currently_reading": [
-    {
-      "title": "How to Rule the World",
-      "author": "Theo Baker",
-      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1765262640l/244970115._SX98_.jpg",
-      "link": "https://www.goodreads.com/book/show/244970115-how-to-rule-the-world"
-    },
     {
       "title": "An Infinite Descent into Pure Mathematics",
       "author": "Clive Newstead",
@@ -16,6 +10,15 @@
     }
   ],
   "recently_read": [
+    {
+      "title": "How to Rule the World",
+      "author": "Theo Baker",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1765262640l/244970115._SX98_.jpg",
+      "link": "https://www.goodreads.com/book/show/244970115-how-to-rule-the-world",
+      "rating": 3,
+      "finished": "2027-01-01",
+      "review": "Baker is clearly an excellent journalist and deeply critical to the resignation of Tessier-Lavigne; the book largely reflects these contributions. I have no doubt that he deserved the Polk award for his work with the Stanford Daily. \n\nThat said, this book suffers from the hubris that most autobiographical journalist thrillers tend to suffer from. Unfortunately, it is substantially more palatable from the likes of the matured Woodward and Bernstein than an 18-year-old nepo-baby (who happens to makes constant reminder of the former attribute). I don't want to spend too much time on nitpicks, but I would say in general that Theo would benefit from that common writers adage of \"show, don't tell\". Far too high a percentage of this book is devoted to how impressed others people at Stanford and in the media industry were of Baker. Moreover, the sections devoted presumably to humanize his persona fall flat, either due to length or shallowness. Too much of the writing feels like a high schooler's attempt at \"subtly\" bragging in a college essay. Cool, you read the OpenAI Codex paper in high school--what does that have to do with anything? It's like he's trying to compensate for not feeling \"tech-y\" enough. I don't have quite the words for it, but there is something deeply insecure about it all.\n\nDid I enjoy it? Definitely.\nIs it all that it could be? Definitely not."
+    },
     {
       "title": "A History of the Arab Peoples",
       "author": "Albert Hourani",
@@ -39,14 +42,6 @@
       "link": "https://www.goodreads.com/book/show/125286.The_Beak_of_the_Finch",
       "rating": 2,
       "finished": "2026-11-30"
-    },
-    {
-      "title": "On Killing Remotely: The Psychology of Killing with Drones",
-      "author": "Wayne Phelps",
-      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1617706473l/55277092._SX98_.jpg",
-      "link": "https://www.goodreads.com/book/show/55277092-on-killing-remotely",
-      "rating": 3,
-      "finished": "2026-11-16"
     }
   ]
 }
