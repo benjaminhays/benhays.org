@@ -1,7 +1,7 @@
 ---
 title: "Book Review: How to Rule the World"
 date: 2027-01-01
-draft: true
+draft: false
 toc: false
 images:
 tags:
@@ -17,14 +17,10 @@ tags:
 
 That said, this book suffers from the hubris that most autobiographical journalist thrillers tend to suffer from. Unfortunately, it is substantially more palatable from the likes of the matured Woodward and Bernstein than from an 18-year-old nepo-baby (who happens to make constant reminders of the former attribute). I don't want to spend too much time on nitpicks, but in general Theo would benefit from that common writer's adage: "show, don't tell."
 
-Far too high a percentage of this book is devoted to how impressed other people at Stanford and in the media industry were by Baker. The sections presumably meant to humanize his persona fall flat, either due to length or shallowness. Too much of the writing feels like a high schooler's attempt at "subtly" bragging in a college essay. Cool, you read the OpenAI Codex paper in high school. What does that have to do with anything? It's like he's trying to compensate for not feeling "tech-y" enough. I don't have quite the words for it, but there is something deeply insecure about it all.
-
-#### Verdict
+Far too high a percentage of this book is devoted to how impressed other people at Stanford and in the media industry were by Baker. The sections presumably meant to humanize his persona fall flat, either due to length or shallowness. Too much of the writing feels like a high schooler's attempt at "subtly" bragging in a college essay. Cool, you read the OpenAI Codex paper in high school--what does that have to do with anything? It's like he's trying to compensate for not feeling "tech-y" enough. I don't have quite the words for it, but there is something deeply insecure about it all.
 
 Did I enjoy it? Definitely.
 
 Is it all that it could be? Definitely not.
-
-Three stars on Goodreads.
 
 Thanks for reading.
