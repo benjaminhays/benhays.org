@@ -3,6 +3,12 @@
   "updated": "2027-01-02",
   "currently_reading": [
     {
+      "title": "The Cathedral & the Bazaar: Musings on Linux and Open Source by an Accidental Revolutionary",
+      "author": "Eric S. Raymond",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1328835964l/134825._SX98_.jpg",
+      "link": "https://www.goodreads.com/book/show/134825.The_Cathedral_the_Bazaar"
+    },
+    {
       "title": "An Infinite Descent into Pure Mathematics",
       "author": "Clive Newstead",
       "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1611453353l/56797794._SX98_.jpg",
@@ -25,7 +31,8 @@
       "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1344264637l/854790._SX98_.jpg",
       "link": "https://www.goodreads.com/book/show/854790.A_History_of_the_Arab_Peoples",
       "rating": 4,
-      "finished": "2026-12-27"
+      "finished": "2026-12-27",
+      "review": "A landmark work for its time, Hourani practically invented the modern ME Studies department at Western universities. There are more relevant and less terse works today, but ultimately A History of the Arab Peoples stands the test of time."
     },
     {
       "title": "The Boy Who Could Change the World: The Writings of Aaron Swartz",
@@ -33,7 +40,8 @@
       "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1447716923l/23258925._SX98_.jpg",
       "link": "https://www.goodreads.com/book/show/23258925-the-boy-who-could-change-the-world",
       "rating": 4,
-      "finished": "2026-12-05"
+      "finished": "2026-12-05",
+      "review": "Much can be said of Mr. Swartz. I will not attempt any explanation beyond the simple praise that he was a visionary far beyond his age (both in years and the times he lived in). The only thing keeping this from five stars is the people who posthumously published this. Most of these works are from his blog, in the public domain, more or less. To copyright it all and call it book seems antithetical to the life and work of Aaron, as much have said previously and better articulated."
     },
     {
       "title": "The Beak of the Finch: A Story of Evolution in Our Time",
